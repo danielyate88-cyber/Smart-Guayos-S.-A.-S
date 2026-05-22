@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Guayos D - El Futuro del Fútbol</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+<h1>SMART D</h1>
+<div class="nav-links">
+<a href="#inicio">Inicio</a>
+<a href="#tech">Tecnología</a>
+<a href="#app">App</a>
+<a href="#store">Tienda</a>
+<a href="#contacto">Contacto</a>
+</div>
+</nav>
+
+<section class="hero" id="inicio">
+<video autoplay muted loop>
+<source src="https://cdn.coverr.co/videos/coverr-football-training-1600.mp4" type="video/mp4">
+</video>
+<div class="hero-content">
+<h2>SMART GUAYOS D ⚽</h2>
+<p>El futuro del fútbol está en tus pies</p>
+<button class="btn btn-primary" onclick="explorar()">Explorar</button>
+</div>
+</section>
+
+<section class="section" id="tech">
+<h2>⚡ Tecnología Inteligente</h2>
+<div class="cards">
+<div class="card">
+<h3>⚡ Velocidad</h3>
+<p>Registra tu velocidad en tiempo real con sensores de precisión</p>
+</div>
+<div class="card">
+<h3>📍 Distancia</h3>
+<p>Mide cada metro que recorres en el campo</p>
+</div>
+<div class="card">
+<h3>📊 Rendimiento</h3>
+<p>Analiza tu juego como un profesional</p>
+</div>
+<div class="card">
+<h3>🔥 Calorías</h3>
+<p>Monitorea tu gasto calórico durante el partido</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="app">
+<h2>📱 App Inteligente</h2>
+<div class="app-box">
+<h3>SMART D APP</h3>
+<p>Conecta tus guayos y revisa:</p>
+<ul class="app-features">
+<li>✔ Velocidad en tiempo real</li>
+<li>✔ Calorías quemadas</li>
+<li>✔ Análisis de rendimiento</li>
+<li>✔ Historial de partidos</li>
+<li>✔ Comparativa con amigos</li>
+<li>✔ Estadísticas avanzadas</li>
+</ul>
+<button class="btn btn-secondary" onclick="descargarApp()">Descargar App</button>
+</div>
+</section>
+
+<section class="section" id="store">
+<h2>🛒 Tienda Oficial</h2>
+<div class="store">
+<div class="product">
+<div class="product-image">📍</div>
+<h3>Smart D Pro</h3>
+<p class="price">$299.000 COP</p>
+<ul class="features">
+<li>Sensor básico</li>
+<li>App esencial</li>
+<li>1 año garantía</li>
+</ul>
+<button class="btn btn-buy" onclick="comprar('Pro')">Comprar</button>
+</div>
+
+<div class="product featured">
+<div class="badge">Popular</div>
+<div class="product-image">⚡</div>
+<h3>Smart D Elite</h3>
+<p class="price">$399.000 COP</p>
+<ul class="features">
+<li>Sensor avanzado</li>
+<li>App completa</li>
+<li>2 años garantía</li>
+<li>Soporte prioritario</li>
+</ul>
+<button class="btn btn-buy" onclick="comprar('Elite')">Comprar</button>
+</div>
+
+<div class="product">
+<div class="product-image">🔥</div>
+<h3>Smart D Ultra</h3>
+<p class="price">$499.000 COP</p>
+<ul class="features">
+<li>Sensor profesional</li>
+<li>App premium</li>
+<li>3 años garantía</li>
+<li>Soporte 24/7</li>
+<li>Actualizaciones gratis</li>
+</ul>
+<button class="btn btn-buy" onclick="comprar('Ultra')">Comprar</button>
+</div>
+</div>
+</section>
+
+<section class="section" id="contacto">
+<h2>📧 Contacto</h2>
+<form class="contact-form" onsubmit="enviarContacto(event)">
+<input type="text" placeholder="Tu nombre" required>
+<input type="email" placeholder="Tu correo" required>
+<textarea placeholder="Tu mensaje" rows="5" required></textarea>
+<button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+</form>
+</section>
+
+<footer>
+<p>© 2026 Smart Guayos D | Futuro Deportivo</p>
+<p>Hecho con ❤️ por Smart Sports Innovation</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
